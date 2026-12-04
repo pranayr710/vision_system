@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 import os
 
-img_path = "/home/meghapranay/visionsystem/VisionOS-pre_release/VisionOS-pre_release/testcases/Pic_2026_03_31_134417_1.bmp"
+img_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "testcases", "Pic_2026_03_31_134417_1.bmp")
 img = cv2.imread(img_path, cv2.IMREAD_GRAYSCALE)
 if img is None:
     print(f"Error: Could not load {img_path}")

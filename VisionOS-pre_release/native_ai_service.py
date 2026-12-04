@@ -8,7 +8,7 @@ import time
 import uuid
 
 # Absolute paths for stability
-PROJECT_ROOT = "/home/meghapranay/visionsystem/VisionOS-pre_release"
+PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
 CALIPER_BIN = os.path.join(PROJECT_ROOT, "assignment1/build/caliper")
 SCREW_ENGINE_DIR = os.path.join(PROJECT_ROOT, "screw_final/screw1/screw_detection/screw_detection")
 

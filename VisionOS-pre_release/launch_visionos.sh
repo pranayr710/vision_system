@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # REBUILT VisionOS Master Launch Script (v4.0 - Ultra Stable)
-PROJECT_ROOT="/home/meghapranay/visionsystem/VisionOS-pre_release"
+PROJECT_ROOT="$(cd "$(dirname "$0")" && pwd)"
 APP_DIR="$PROJECT_ROOT/quality-inspection-app"
 PYTHON_BIN="$PROJECT_ROOT/screw_final/screw1/screw_detection/screw_detection/env_linux/bin/python3"
 export PATH="$PROJECT_ROOT/node_runtime/bin:$PATH"

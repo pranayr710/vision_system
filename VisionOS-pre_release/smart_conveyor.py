@@ -6,7 +6,7 @@ API_URL = "http://127.0.0.1:3000/api/inspect"
 TRIGGER_URL = "http://127.0.0.1:3000/api/pipeline/simulate_trigger"
 
 # Source management
-TESTCASES_DIR = "/home/meghapranay/visionsystem/VisionOS-pre_release/VisionOS-pre_release/testcases"
+TESTCASES_DIR = os.environ.get("TESTCASES_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "testcases"))
 IMAGE_PATHS = []
 
 def natural_sort_key(s):
